@@ -1,0 +1,13 @@
+.venv/
+.venv-mac/
+__pycache__/
+*.pyc
+/SORAXIOM IPS MAX Toolkit.app/
+/dist/
+/.build-mac/
+src/ipsmax/gallery_assets/*.png
+*.sav
+*.gba
+logs/
+recovered/
+.DS_Store
